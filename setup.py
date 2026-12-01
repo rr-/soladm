@@ -1,8 +1,8 @@
 from setuptools import setup, find_packages
 
 setup(
-    author='Marcin Kurczewski',
-    author_email='rr-@sakuya.pl',
+    author='Laura Kurczewska',
+    author_email='dash@bad.pink',
     name='soladm',
     long_description='Soldat Admin client',
     version='0.1',
